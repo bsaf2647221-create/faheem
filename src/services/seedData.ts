@@ -1,0 +1,131 @@
+import type { BusinessSettings, Category, Product } from '../types';
+
+export const HERO_IMAGE_URL = '/src/assets/images/hero_creamy_studio_1798280987544.jpg';
+
+export const INITIAL_SETTINGS: BusinessSettings = {
+  businessName: 'Creamy Studio',
+  tagline: 'A Little Scoop of Happiness!',
+  email: 'hello@creamystudio.pk',
+  phone: '+92 300 0000000',
+  address: 'Block 7, Clifton, Karachi, Pakistan',
+  hours: 'Daily: 12:00 PM – 11:30 PM',
+  currency: 'PKR',
+  discountPercentage: 10,
+  discountThreshold: 5000,
+  minimumOrderAmount: 250,
+  deliveryCharge: 150,
+  categoryDefaultPrices: {},
+};
+
+export const INITIAL_CATEGORIES: Category[] = [
+  {
+    id: 'cat-scoops',
+    name: 'Scoops',
+    slug: 'scoops',
+    description: 'Freshly hand-scooped artisanal servings, bright and creamy.',
+    priceOverride: null,
+    sortOrder: 1,
+    isActive: true,
+  },
+  {
+    id: 'cat-tubs',
+    name: 'Tubs',
+    slug: 'tubs',
+    description: 'Take-home chilled tubs crafted for sharing with family and friends.',
+    priceOverride: null,
+    sortOrder: 2,
+    isActive: true,
+  },
+  {
+    id: 'cat-cones',
+    name: 'Cones',
+    slug: 'cones',
+    description: 'Warm, crisp waffle cones generously layered with your favourite flavour.',
+    priceOverride: null,
+    sortOrder: 3,
+    isActive: true,
+  },
+];
+
+export const INITIAL_PRODUCTS: Product[] = [
+  {
+    id: 'prod-mango-masti',
+    name: 'Mango Masti',
+    slug: 'mango-masti',
+    description:
+      'Sun-ripened Alphonso and Sindhri mangoes folded into silky slow-churned cream for a bright, tropical classic that captures Pakistani summer in every bite.',
+    flavourNotes: 'Sweet mango · fresh cream · light citrus finish',
+    basePrice: 500,
+    categoryId: 'cat-scoops',
+    categoryPrices: {},
+    imageUrl: '/src/assets/images/flavour_mango_masti_1798280986857.jpg',
+    accentColor: '#FFD54F',
+    stockQuantity: 120,
+    isFeatured: true,
+    isActive: true,
+  },
+  {
+    id: 'prod-choco-dhamaka',
+    name: 'Choco Dhamaka',
+    slug: 'choco-dhamaka',
+    description:
+      'Velvety dark cocoa ice cream rippled with glossy house-made chocolate ganache and topped with delicate cocoa shavings for serious chocolate lovers.',
+    flavourNotes: 'Dark cocoa · roasted fudge · silky ganache',
+    basePrice: 500,
+    categoryId: 'cat-cones',
+    categoryPrices: {},
+    imageUrl: '/src/assets/images/flavour_choco_dhamaka_1798280987974.jpg',
+    accentColor: '#54352F',
+    stockQuantity: 110,
+    isFeatured: true,
+    isActive: true,
+  },
+  {
+    id: 'prod-pista-nawab',
+    name: 'Pista Nawab',
+    slug: 'pista-nawab',
+    description:
+      'Roasted green pistachio cream inspired by heritage kulfi, layered with crushed Iranian pistachios, crushed green cardamom, and saffron strands.',
+    flavourNotes: 'Toasted pistachio · green cardamom · saffron',
+    basePrice: 600,
+    categoryId: 'cat-tubs',
+    categoryPrices: {},
+    imageUrl: '/src/assets/images/flavour_pista_nawab_1798280987348.jpg',
+    accentColor: '#75DCCB',
+    stockQuantity: 90,
+    isFeatured: true,
+    isActive: true,
+  },
+  {
+    id: 'prod-strawberry-swirl',
+    name: 'Strawberry Swirl',
+    slug: 'strawberry-swirl',
+    description:
+      'Playful pastel berry ice cream swirled generously with tangy house-simmered strawberry compote and fresh fruit brightness.',
+    flavourNotes: 'Fresh strawberry · sweet cream · ruby berry ripple',
+    basePrice: 650,
+    categoryId: 'cat-scoops',
+    categoryPrices: {},
+    imageUrl: '/src/assets/images/flavour_strawberry_swirl_1798280986928.jpg',
+    accentColor: '#F68F9C',
+    stockQuantity: 95,
+    isFeatured: true,
+    isActive: true,
+  },
+  {
+    id: 'prod-rabri-rani',
+    name: 'Rabri Rani',
+    slug: 'rabri-rani',
+    description:
+      'Slow-reduced saffron cardamom milk rabri churned extraordinarily dense and smooth, finished with slivered almonds, crushed pistachios, and dried rose petals.',
+    flavourNotes: 'Slow-simmered rabri · saffron · rose petals · almonds',
+    basePrice: 700,
+    categoryId: 'cat-tubs',
+    categoryPrices: {},
+    imageUrl: '/src/assets/images/flavour_rabri_rani_1798280987306.jpg',
+    accentColor: '#FFD54F',
+    stockQuantity: 80,
+    isFeatured: true,
+    isActive: true,
+  },
+];
